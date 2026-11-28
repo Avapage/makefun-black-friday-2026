@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DealVerdict — Black Friday 2026, checked deal by deal</title>
+<meta name="description" content="33 real Black Friday 2026 deals, each price-checked on 28 November 2026, with a verdict on whether the cut is real. Search and filter by category, store and discount.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top">
+  <div class="wrap">
+    <div class="brand">
+      <span class="mark">DV</span>
+      <div>
+        <h1>DealVerdict</h1>
+        <p class="tag">Black Friday 2026 · every price checked 28 Nov 2026</p>
+      </div>
+    </div>
+    <div class="countdown" id="countdown" aria-label="Time left until Cyber Monday ends">
+      <span class="cd-label">Cyber Monday ends in</span>
+      <span class="cd-time" id="cd-time">—</span>
+    </div>
+  </div>
+</header>
+
+<main class="wrap">
+  <section class="stats" id="stats" aria-label="Board totals"></section>
+
+  <section class="controls" aria-label="Find a deal">
+    <input id="q" type="search" placeholder="Search a product, brand or store…" autocomplete="off" aria-label="Search deals">
+    <div class="chips" id="cats" role="group" aria-label="Category"></div>
+    <div class="row">
+      <label>Store
+        <select id="store" aria-label="Store"></select>
+      </label>
+      <label>Min. discount
+        <select id="mindisc" aria-label="Minimum discount">
+          <option value="0">Any discount</option>
+          <option value="20">20% off or more</option>
+          <option value="30">30% off or more</option>
+          <option value="40">40% off or more</option>
+          <option value="50">50% off or more</option>
+        </select>
+      </label>
+      <label>Sort
+        <select id="sort" aria-label="Sort deals">
+          <option value="pct">Biggest % off</option>
+          <option value="saved">Biggest $ saved</option>
+          <option value="low">Price: low to high</option>
+          <option value="high">Price: high to low</option>
+          <option value="az">Name A–Z</option>
+        </select>
+      </label>
+      <label class="onlyreal"><input type="checkbox" id="onlyreal"> Real deals only (30%+ off)</label>
+    </div>
+  </section>
+
+  <p class="count" id="count" aria-live="polite"></p>
+  <section id="view" aria-live="polite"></section>
+
+  <section class="method">
+    <h2>How a deal earns its verdict</h2>
+    <ol>
+      <li><strong>Found, not invented.</strong> Every deal on this board was read off a live deals source on 28 November 2026 — a store page or a deals roundup that showed the price. No product, store, price or link here comes from memory or guesswork.</li>
+      <li><strong>Checked, with a time.</strong> Each card shows when its price was checked and the source that showed it. Prices move and stock runs out — confirm at checkout.</li>
+      <li><strong>Verdict from the cut.</strong> The verdict is the discount against the listed usual price: 50%+ is a <span class="pill v-deep">DEEP CUT</span>, 30–49% a <span class="pill v-real">REAL DEAL</span>, 20–29% <span class="pill v-solid">SOLID</span>, under 20% <span class="pill v-mild">MILD</span>. We do not claim a historic-low check we did not run.</li>
+      <li><strong>Links go to the store.</strong> “View at store” opens the store's own search for that product, so you land on the product at the store that sells it.</li>
+    </ol>
+    <p class="fine">Sale dates: Black Friday was Friday 27 November 2026. Best Buy doorbusters mostly end Saturday 28 November; Walmart and Target sales end Sunday 29 November; Amazon runs through Cyber Monday, Monday 30 November; Walmart's Cyber Monday sale runs online to Wednesday 2 December.</p>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <p>DealVerdict — an independent board built for the make.fun Black Friday bounty. Not affiliated with Amazon, Walmart, Best Buy or Target. Prices checked 28 Nov 2026, 01:15 UTC; verify at checkout before you buy.</p>
+  </div>
+</footer>
+
+<script type="module" src="main.js"></script>
+</body>
+</html>
